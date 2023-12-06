@@ -8,7 +8,7 @@
 <img width="485" alt="2" src="https://github.com/Siim0u/ops-steemid/assets/112852891/3dd83283-038b-4ce2-9434-1dbb5ce89840"><br>
 ÜL 2<br>
 <img width="702" alt="Kuvatõmmis 2023-12-06 200052" src="https://github.com/Siim0u/ops-steemid/assets/112852891/9942e889-b980-4db9-8fe5-1624e0c6a14f">
-ÜL 3 2. 404 - Not Found: Tähendab, et otsitud URL-ga lehte ei leitud.<br>
+ÜL 3 - 2. 404 - Not Found: Tähendab, et otsitud URL-ga lehte ei leitud.<br>
 <img width="623" alt="Kuvatõmmis 2023-12-06 201906" src="https://github.com/Siim0u/ops-steemid/assets/112852891/da2b3bc6-9fe4-4658-abd2-d098c44ab309">
 <img width="579" alt="Kuvatõmmis 2023-12-06 205000" src="https://github.com/Siim0u/ops-steemid/assets/112852891/8b516b0c-fb5c-4077-aa17-0b099b4853bc"><br>
 ÜL 4<br>

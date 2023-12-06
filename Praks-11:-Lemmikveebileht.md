@@ -1,4 +1,6 @@
 **11. Praktikum**<br>
+
+
 11. praktikumis sain teada, mis asi on DNS ja erinevad protokollid, mis seonduvad sellega. Tegin terve aruande siia vikilehele ühtsuse mõttes, kuigi ülesanded 2 ja 4 ei käi otseselt lemmikveebilehe kohta.<br>
 **ÜL 1**<br>
 <img width="489" alt="1" src="https://github.com/Siim0u/ops-steemid/assets/112852891/62f866cf-42af-40ed-9acf-8dc3ad2abc61">
